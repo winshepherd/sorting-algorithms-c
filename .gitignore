@@ -1,0 +1,17 @@
+# Build artifacts
+*.exe
+*.out
+*.o
+*.obj
+
+# Debug files
+*.dSYM/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Backup files
+*~
