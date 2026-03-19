@@ -3,7 +3,7 @@ CFLAGS = -Wall -Wextra -std=c99 -O2
 TARGET = sorting_benchmark
 
 # Source files
-SOURCES = main.c bubble_sort.c insertion_sort.c selection_sort.c merge_sort.c quick_sort.c heap_sort.c
+SOURCES = main.c bubble_sort.c insertion_sort.c selection_sort.c merge_sort.c quick_sort.c heap_sort.c utils.c
 OBJECTS = $(SOURCES:.c=.o)
 
 # Default target
